@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_sale_blanket_contract_user,sale.blanket.contract,model_sale_blanket_contract,base.group_user,1,1,1,1
+access_sale_blanket_contract_line_user,sale.blanket.contract.line,model_sale_blanket_contract_line,base.group_user,1,1,1,1

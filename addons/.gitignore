@@ -1,0 +1,9 @@
+db-data/
+odoo-data/
+__pycache__/
+*.pyc
+.env
+
+# MacOS stuff
+.DS_Store
+
